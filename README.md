@@ -1,4 +1,12 @@
+
+  
 <div align="center">
+
+  <h1>ROSEY</h1>
+  <h3><b>Intelligent Omnichannel Campaign & Lead Generation Platform</b></h3>
+  <p><i>Orchestrate your B2B outreach across Email and WhatsApp seamlessly.</i><br/>
+  <i>Leverage AI to personalize content and sync replies effortlessly.</i></p>
+  
   <img src="https://img.shields.io/badge/STATUS-ACTIVE%20DEVELOPMENT-00f2fe?style=for-the-badge&labelColor=333333" alt="Status" />
   <img src="https://img.shields.io/badge/NEXT.JS-16.1.6-000000?style=for-the-badge&logo=nextdotjs&logoColor=white&labelColor=333333" alt="Next.js" />
   <img src="https://img.shields.io/badge/NODE.JS-WORKER-339933?style=for-the-badge&logo=nodedotjs&logoColor=white&labelColor=333333" alt="Node.js Worker" />
@@ -8,11 +16,7 @@
   <br />
   <br />
 
-  <h1>ROSEY</h1>
   
-  <h3><b>Intelligent Omnichannel Campaign & Lead Generation Platform</b></h3>
-  <p><i>Orchestrate your B2B outreach across Email and WhatsApp seamlessly.</i><br/>
-  <i>Leverage AI to personalize content and sync replies effortlessly.</i></p>
 </div>
 
 <br />
